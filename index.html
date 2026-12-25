@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bloodhound — Open-source Blood AI chat app</title>
+<style>
+body{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;max-width:46rem;margin:3rem auto;padding:0 1.25rem;line-height:1.65;color:#18181b;background:#faf8f5}
+h1{font-size:2.2rem;letter-spacing:-.03em;margin-bottom:.2rem}
+.tag{color:#b91c1c;font-size:.9rem;text-transform:uppercase;letter-spacing:.12em}
+a{color:#b91c1c}
+pre,code{background:#f0ebe4;padding:.15rem .35rem;border-radius:4px}
+section{border-top:1px solid #e4ddd4;padding-top:1.25rem;margin-top:2rem}
+</style>
+</head>
+<body>
+<p class="tag">Open source · built with Blood</p>
+<h1>Bloodhound</h1>
+<p>An open, maximally connectable AI chat app built on native Android and an embedded <a href="https://blood-lang.org">Blood</a> agent core.</p>
+<section>
+<h2>For Blood developers</h2>
+<p>Bloodhound is an open-source reference for embedding Blood in a production mobile app: an embedded <code>fx</code> Blood C ABI cdylib (<code>libbloodhound_fx.so</code>) driven over JNI, local GGUF inference via llama.cpp, OpenCode Go streaming, and deterministic 60 FPS UI movie-mode verification.</p>
+</section>
+<section>
+<h2>Architecture notes</h2>
+<ul>
+<li>Embedded Blood <code>fx</code> core: <code>blood build fx.libfx --emit cdylib --target aarch64-linux-android --release</code></li>
+<li>JNI bridge (<code>fx_jni.c</code>) and OpenAI-compatible local model server</li>
+<li>Deterministic Compose <code>MainTestClock</code> frame export at exact 60 FPS</li>
+</ul>
+</section>
+<section>
+<h2>Resources</h2>
+<p><a href="https://github.com/tosage05/bloodhound">Source repository</a> · <a href="https://blood-lang.org">Blood language</a> · <a href="https://bloodpkgs.org">bloodpkgs.org</a></p>
+</section>
+</body>
+</html>
