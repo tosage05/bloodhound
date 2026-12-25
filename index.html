@@ -22,14 +22,6 @@ section{border-top:1px solid #e4ddd4;padding-top:1.25rem;margin-top:2rem}
 <p>Bloodhound is an open-source reference for embedding Blood in a production mobile app: an embedded <code>fx</code> Blood C ABI cdylib (<code>libbloodhound_fx.so</code>) driven over JNI, local GGUF inference via llama.cpp, OpenCode Go streaming, and deterministic 60 FPS UI movie-mode verification.</p>
 </section>
 <section>
-<h2>Architecture notes</h2>
-<ul>
-<li>Embedded Blood <code>fx</code> core: <code>blood build fx.libfx --emit cdylib --target aarch64-linux-android --release</code></li>
-<li>JNI bridge (<code>fx_jni.c</code>) and OpenAI-compatible local model server</li>
-<li>Deterministic Compose <code>MainTestClock</code> frame export at exact 60 FPS</li>
-</ul>
-</section>
-<section>
 <h2>Resources</h2>
 <p><a href="https://github.com/tosage05/bloodhound">Source repository</a> · <a href="https://blood-lang.org">Blood language</a> · <a href="https://bloodpkgs.org">bloodpkgs.org</a></p>
 </section>
